@@ -1,0 +1,9 @@
+[project]
+name = "openclaw-readiness-kit"
+version = "0.1.0"
+description = "Synthetic deployment preflight, drift review, and acceptance evidence kit."
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.unittest]
+start-directory = "tests"

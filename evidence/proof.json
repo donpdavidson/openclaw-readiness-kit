@@ -1,0 +1,45 @@
+{
+  "checks": [
+    {
+      "command": "python3 -m unittest discover -s tests -v",
+      "return_code": 0,
+      "status": "PASS",
+      "test_count": 22
+    },
+    {
+      "command": "python3 scripts/no_network_proof.py",
+      "result": {
+        "files_scanned": 8,
+        "limitation": "This scan covers reviewed Python files and selected obvious static patterns. It is not a runtime impossibility proof and cannot cover future, generated, native, or externally supplied code.",
+        "method": "bounded static network-risk AST scan of every repository Python file",
+        "network_risk_findings": [],
+        "scanned_files": [
+          "scripts/example.py",
+          "scripts/no_network_proof.py",
+          "scripts/proof.py",
+          "src/__init__.py",
+          "src/readiness.py",
+          "tests/__init__.py",
+          "tests/test_network_scan.py",
+          "tests/test_readiness.py"
+        ],
+        "status": "PASS"
+      },
+      "return_code": 0,
+      "status": "PASS"
+    },
+    {
+      "command": "python3 scripts/example.py",
+      "return_code": 0,
+      "status": "PASS"
+    }
+  ],
+  "external_effects": [],
+  "repository": "openclaw-readiness-kit",
+  "schema_version": 1,
+  "source_sha256": {
+    "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/readiness.py": "2ef37178d4922223984b28f558364d03deb771d459f5dc86f2cc2c22c6c414e7"
+  },
+  "status": "PASS"
+}

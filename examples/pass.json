@@ -1,0 +1,16 @@
+{
+  "rows": [
+    {
+      "claim": "Mock configuration matches the reviewed baseline",
+      "evidence": "Synthetic comparison reports no changes",
+      "required": true,
+      "status": "PASS"
+    },
+    {
+      "claim": "Rollback ownership is named",
+      "evidence": "Synthetic role is present",
+      "required": true,
+      "status": "PASS"
+    }
+  ]
+}

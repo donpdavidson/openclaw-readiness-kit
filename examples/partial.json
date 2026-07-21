@@ -1,0 +1,16 @@
+{
+  "rows": [
+    {
+      "claim": "Mock configuration matches the reviewed baseline",
+      "evidence": "Synthetic comparison reports no changes",
+      "required": true,
+      "status": "PASS"
+    },
+    {
+      "claim": "Rollback rehearsal is reviewed",
+      "evidence": "Template exists but rehearsal evidence is absent",
+      "required": true,
+      "status": "PARTIAL"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "drift": {
+    "details": {
+      "baseline_schema": {
+        "errors": [],
+        "mismatches": {},
+        "missing_keys": [],
+        "unknown_keys": []
+      },
+      "candidate_schema": {
+        "errors": [],
+        "mismatches": {},
+        "missing_keys": [],
+        "unknown_keys": []
+      },
+      "changes": {}
+    },
+    "status": "PASS"
+  },
+  "external_effects": [],
+  "matrix": {
+    "details": {
+      "rows": [
+        {
+          "claim": "Mock configuration matches the reviewed baseline",
+          "evidence": "Synthetic comparison reports no changes",
+          "required": true,
+          "status": "PASS"
+        },
+        {
+          "claim": "Rollback ownership is named",
+          "evidence": "Synthetic role is present",
+          "required": true,
+          "status": "PASS"
+        }
+      ]
+    },
+    "status": "PASS"
+  },
+  "preflight": {
+    "details": {
+      "errors": [],
+      "mismatches": {},
+      "missing_keys": [],
+      "unknown_keys": []
+    },
+    "status": "PASS"
+  },
+  "status": "PASS"
+}

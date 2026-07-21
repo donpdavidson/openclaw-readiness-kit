@@ -1,0 +1,16 @@
+{
+  "rows": [
+    {
+      "claim": "Approval mode requires a human",
+      "evidence": "Synthetic candidate uses an automatic mode",
+      "required": true,
+      "status": "BLOCKED"
+    },
+    {
+      "claim": "Rollback ownership is named",
+      "evidence": "Synthetic role is present",
+      "required": true,
+      "status": "PASS"
+    }
+  ]
+}

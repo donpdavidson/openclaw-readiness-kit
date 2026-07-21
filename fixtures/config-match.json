@@ -1,0 +1,7 @@
+{
+  "agent_count": 2,
+  "approval_mode": "human",
+  "evidence_mode": "deterministic",
+  "release_channel": "disabled",
+  "rollback_owner": "release-reviewer"
+}
